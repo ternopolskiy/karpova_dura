@@ -34,6 +34,7 @@ project/
 │   │   ├── versions/         # Файлы миграций
 │   │   ├── env.py           # Конфигурация Alembic
 │   │   └── script.py.mako   # Шаблон миграций
+│   ├── uploads/ # Файлы с загруженными изображениями
 │   ├── alembic.ini          # Конфигурация Alembic
 │   ├── requirements.txt     # Python зависимости
 │   ├── .env                 # Переменные окружения
@@ -47,7 +48,7 @@ project/
 └── README.md
 ```
 
-![Структура проекта](images_homework/project_structure.png)
+![Структура проекта](images_homework/project_structure.jpg)
 
 ## 🔧 Установка и запуск
 
@@ -81,7 +82,7 @@ alembic revision --autogenerate -m "Initial migration"
 alembic upgrade head
 ```
 
-![Миграции](images_homework/migrations.png)
+![Миграции](images_homework/migrations.jpg)
 
 ### Шаг 4: Запуск сервера
 
@@ -143,7 +144,6 @@ categories (1) ──< (N) products (1) ──< (N) reviews
 - **One-to-Many**: Одна категория → много товаров
 - **One-to-Many**: Один товар → много отзывов
 
-![База данных](images_homework/database.png)
 
 ## 📡 API Endpoints
 
